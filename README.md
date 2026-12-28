@@ -9,6 +9,10 @@ Open source under the MIT licence: use it, fork it, change it.
 
 ## Use it
 
+**Try it now:** https://work-hub.our-forever-c67d.workers.dev
+
+Or host your own copy:
+
 1. Download or fork this repository.
 2. Host the folder on any static host (Vercel, GitHub Pages, Netlify, Cloudflare Pages) or run it locally (below). On Vercel: New Project → import this repository → Deploy. No build step or settings needed.
 3. Open it on your phone and add it to your Home Screen. It installs as an app and works offline.
