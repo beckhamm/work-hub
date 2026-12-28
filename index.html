@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>بليه ودماغه العاليه</title>
+<meta name="claude:search" content="A personal work organiser with projects, tasks, a kanban board and a today view. You add tasks in plain words, move cards between columns and see your day on a tile dashboard. It has a dark look with large coloured tiles, Arabic and English, and works on phone and desktop. Similar to a to-do app, task manager or Trello-style board.">
+<meta name="theme-color" content="#0a0b0d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="بليه">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@800&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app">
+  <nav class="rail" id="rail" aria-label="Main"></nav>
+  <main class="main" id="main"><div class="loading"><div><span class="mark"><i></i><i></i><i></i><i></i><img class="logo" src="icons/logo.svg" alt=""></span>بليه ودماغه العاليه</div></div></main>
+</div>
+<nav class="tabbar" id="tabbar" aria-label="Main"></nav>
+<button class="fab" id="fab" aria-label="New task"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+<div class="scrim" id="scrim"></div>
+<aside class="sheet" id="sheet" aria-hidden="true" role="dialog" aria-modal="true"></aside>
+<div class="pal" id="pal" role="dialog" aria-modal="true" aria-label="Command palette">
+  <input id="pal-in" autocomplete="off" spellcheck="false" aria-label="Search" role="combobox" aria-controls="pal-res" aria-expanded="true">
+  <div class="res" id="pal-res" role="listbox"></div>
+</div>
+<div class="dlg" id="dlg" role="alertdialog" aria-modal="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/i18n.js"></script>
+<script src="js/profile.js" onerror="this.remove()"></script>
+<script src="js/nlp.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

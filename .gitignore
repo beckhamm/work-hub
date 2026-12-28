@@ -1,0 +1,16 @@
+# Never commit personal data. Backups and exports stay on your devices.
+*.backup.json
+work-hub-backup-*.json
+data/
+exports/
+.env
+.env.*
+node_modules/
+.DS_Store
+
+# The personal cartoon logo stays out of git (it is drawn from the owner).
+icons/logo.svg
+icons/logo-*.png
+
+# Personal overrides (your own starter projects) stay out of git.
+js/profile.js

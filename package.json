@@ -1,0 +1,11 @@
+{
+  "name": "work-hub",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Personal work hub (static web app). Code only, no data.",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node tests/nlp.test.js && node tests/dom.test.js && node tests/sync.test.js"
+  },
+  "devDependencies": { "jsdom": "^24.0.0" }
+}
